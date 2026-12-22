@@ -1,5 +1,3 @@
-// Sahil Kumar
-// 11:44AM
 // 12. Water Supply Meter Tiered Commercial Bill
 // Scenario
 // CityWater bills shops in kiloliters: 0-20 kL @ Rs 15, 21-50 kL @ Rs 28, above 50 kL @ Rs 42. Shops using under 15 kL earn a Rs 100 conservation rebate; shops exceeding 60 kL pay a 12% water-stress levy on the usage charge.
